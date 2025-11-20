@@ -1,0 +1,432 @@
+{
+  "navigationItems": [
+    { "id": "about", "label": "About" },
+    { "id": "timeline", "label": "Timeline" },
+    { "id": "prizes", "label": "Prizes" },
+    { "id": "sponsors", "label": "Sponsors" },
+    { "id": "problems", "label": "Challenges" },
+    { "id": "mentors", "label": "Mentors" },
+    { "id": "faqs", "label": "FAQs" }
+  ],
+
+  "hero": {
+    "tagline": "🚀 India's Most Practical Hackathon",
+    "title": "Hackathon 2025",
+    "subtitle": "Build. Innovate. Win.",
+    "description": "A practical hackathon created for developers who want to build real-world projects, sharpen skills, and compete with the best. Join 1000+ developers in India's premier coding experience.",
+    "stats": [
+      { "number": "1000+", "label": "Participants" },
+      { "number": "₹100K+", "label": "Prize Pool" },
+      { "number": "24", "label": "Hours" },
+      { "number": "150+", "label": "Projects" }
+    ]
+  },
+
+  "about": {
+    "title": "About Hackathon 2025",
+    "description": "RealSkill Hackathon 2025 isn't just a competition — it's a real-world build sprint. You'll face practical challenges, ship working features, and create a product that can actually be deployed — all under time pressure, just like real industry scenarios. If you want to test your skills, learn fast, and prove that you can build for real, this is the hackathon you shouldn't miss. Turn your ideas into something that works. Something that lasts. Something you can show to the world. And not to forgot, Plenty of cash prizes to be won",
+    "features": [
+      {
+        "icon": "🚀",
+        "title": "Hands-On Learning",
+        "description": "Work on real projects that enhance your portfolio and give you practical experience",
+        "color": "from-blue-500 to-cyan-500"
+      },
+      {
+        "icon": "👥",
+        "title": "Community Driven",
+        "description": "Collaborate with like-minded developers and build connections across India",
+        "color": "from-green-500 to-emerald-500"
+      },
+      {
+        "icon": "🏆",
+        "title": "Career Boost",
+        "description": "Get noticed by top tech companies and unlock new career opportunities",
+        "color": "from-purple-500 to-pink-500"
+      },
+      {
+        "icon": "💡",
+        "title": "Real Innovation",
+        "description": "Solve actual problems with creative solutions that make a difference",
+        "color": "from-orange-500 to-red-500"
+      },
+      {
+        "icon": "🤝",
+        "title": "Expert Mentorship",
+        "description": "Learn from industry experts and get guidance throughout your journey",
+        "color": "from-indigo-500 to-purple-500"
+      },
+      {
+        "icon": "🌍",
+        "title": "National Platform",
+        "description": "Showcase your skills on a national stage and gain recognition",
+        "color": "from-teal-500 to-blue-500"
+      }
+    ]
+  },
+
+  "mentors": {
+    "title": "Meet Our Mentors",
+    "description": "Learn from industry experts who will guide you throughout your hackathon journey. Our mentors bring years of experience from top tech companies and startups.",
+    "mentorsList": [
+      {
+        "name": "Dr. Sarah Chen",
+        "role": "AI Research Lead",
+        "company": "Google AI",
+        "expertise": ["Machine Learning", "Computer Vision", "NLP"],
+        "experience": "10+ years in AI research",
+        "photo": "👩‍💼",
+        "achievements": ["Published 20+ research papers", "Ex-Professor at Stanford"]
+      },
+      {
+        "name": "Alex Rodriguez",
+        "role": "CTO & Co-founder",
+        "company": "TechStart Inc",
+        "expertise": ["Cloud Architecture", "DevOps", "System Design"],
+        "experience": "8+ years in startup ecosystem",
+        "photo": "👨‍💻",
+        "achievements": ["Built 3 successful startups", "Angel Investor"]
+      },
+      {
+        "name": "Priya Patel",
+        "role": "Senior Product Manager",
+        "company": "Microsoft",
+        "expertise": ["Product Strategy", "UX Research", "Agile Methodology"],
+        "experience": "7+ years in product management",
+        "photo": "👩‍💼",
+        "achievements": ["Launched 10+ products", "Product Mentor at Y Combinator"]
+      },
+      {
+        "name": "James Wilson",
+        "role": "Blockchain Architect",
+        "company": "CoinBase",
+        "expertise": ["Web3", "Smart Contracts", "DeFi"],
+        "experience": "6+ years in blockchain",
+        "photo": "👨‍🔬",
+        "achievements": ["Built 50+ smart contracts", "Blockchain Educator"]
+      }
+    ],
+    "cta": {
+      "title": "Want to Become a Mentor?",
+      "description": "Share your expertise and guide the next generation of developers. Join our elite mentor network."
+    }
+  },
+
+  "timeline": {
+    "title": "Event Timeline",
+    "events": [
+      {
+        "title": "Registrations Open",
+        "date": "18th Nov",
+        "status": "active",
+        "description": "Early registration gets you exclusive resources and mentorship sessions",
+        "icon": "📅"
+      },
+      {
+        "title": "Registration Ends",
+        "date": "5 December 2025",
+        "status": "upcoming",
+        "description": "Kickoff event, with the annoucemnet of first round of qualifiers",
+        "icon": "🎯"
+      },
+      {
+        "title": "Second round submission",
+        "date": "10 December 2025",
+        "status": "upcoming",
+        "description": "Final project submissions due with demo videos and documentation",
+        "icon": "⏰"
+      },
+      {
+        "title": "Finalists Announcement",
+        "date": "15 December 2025",
+        "status": "upcoming",
+        "description": "Announecement of top 20 teams selected for the grand finale",
+        "icon": "🏆"
+      },
+      {
+        "title": "Grand Finale Event",
+        "date": "11 January 2026",
+        "status": "upcoming",
+        "description": "Announecement of top 20 teams selected for the grand finale",
+        "icon": "🏆"
+      }
+    ]
+  },
+
+  "prizes": {
+    "title": "Prizes & Rewards",
+    "mainPrizes": [
+      {
+        "rank": "🥇",
+        "title": "1st Prize",
+        "prize": "Prizes Worth ₹50,000",
+        "color": "from-yellow-400 to-orange-500",
+        "extras": ["Winner Certificate", "Featured on our platform", "Interview opportunities", "Mentorship sessions", "And lot of goodies"]
+      },
+      {
+        "rank": "🥈",
+        "title": "2nd Prize",
+        "prize": "Prizes Worth ₹30,000",
+        "color": "from-gray-400 to-gray-600",
+        "extras": ["Runner-up Certificate", "Exclusive swag kit", "Mentorship session", "Community spotlight", "Exclusive Goodies from sponsors"]
+      },
+      {
+        "rank": "🥉",
+        "title": "3rd Prize",
+        "prize": "Prizes Worth ₹15,000",
+        "color": "from-orange-700 to-orange-900",
+        "extras": ["Finalist Certificate", "Swag kit", "Community spotlight", "Networking opportunities", "Internship opportunities"]
+      }
+    ],
+    "specialPrizes": {
+      "title": "Special Category Prizes",
+      "prizes": [
+        { "name": "Best Hardware", "prize": "₹2,000", "icon": "🎨" },
+        { "name": "Most Innovative", "prize": "₹2,000", "icon": "💡" },
+        { "name": "Best Tech", "prize": "₹2,000", "icon": "⚙️" },
+        { "name": "People's Choice", "prize": "₹2,000", "icon": "👥" }
+      ]
+    }
+  },
+
+  "sponsors": {
+    "title": "Our Sponsors",
+    "description": "We're grateful to the amazing organizations that support RealSkill Hackathon 2025 and help us create an unforgettable experience for all participants.",
+    "sponsorsList": [
+      {
+        "name": "RealSkill",
+        "logo": "🔮",
+        "tier": "platinum",
+        "description": "Leading platform for practical skill development"
+      },
+      {
+        "name": "TechLabs",
+        "logo": "🔬",
+        "tier": "gold",
+        "description": "Innovation lab driving tech research"
+      },
+      {
+        "name": "DataWorks",
+        "logo": "📊",
+        "tier": "gold",
+        "description": "Data analytics and AI solutions provider"
+      },
+      {
+        "name": "Cloudify",
+        "logo": "☁️",
+        "tier": "silver",
+        "description": "Cloud infrastructure specialists"
+      },
+      {
+        "name": "CodeHub",
+        "logo": "💻",
+        "tier": "silver",
+        "description": "Developer tools and platform"
+      },
+      {
+        "name": "InnovateX",
+        "logo": "⚡",
+        "tier": "silver",
+        "description": "Startup accelerator and venture fund"
+      }
+    ],
+    "partners": [
+      { "name": "Mentors Inc", "type": "mentorship", "logo": "👨‍💼" },
+      { "name": "University Partners", "type": "academic", "logo": "🎓" },
+      { "name": "Community Sponsors", "type": "community", "logo": "🤝" },
+      { "name": "Tech Media", "type": "media", "logo": "📰" }
+    ],
+    "cta": {
+      "title": "Want to Become a Partner?",
+      "description": "Join us in empowering the next generation of developers. Partner with RealSkill Hackathon 2025 and get access to top tech talent."
+    }
+  },
+
+  "problemStatements": {
+    "title": "Problem Statements — Choose Your Challenge",
+    "description": "Browse curated problem statements across different sectors. Pick a sector that aligns with your interests, form a team, and submit a solution that addresses real-world challenges.",
+    "statements": [
+      {
+        "sector": "Healthcare",
+        "icon": "🏥",
+        "prompt": "Telemedicine access in rural areas — design an affordable, low-bandwidth consultation tool.",
+        "challenges": ["Limited internet connectivity", "Healthcare infrastructure", "User adoption"],
+        "skills": ["Medtech", "UI/UX Design", "Sensor integration", "machine learning"]
+      },
+      {
+        "sector": "Solution to Pollution",
+        "icon": "📚",
+        "prompt": "Adaptive Build a pollution-awareness and prevention engine that turns real-time environmental data into actionable steps for cleaner living",
+        "challenges": ["Data", "Accuracy", "Coverage", "Adoptability"],
+        "skills": ["Machine Learning", "Data Analysis", "Hardware and sensors Integration"]
+      },
+      {
+        "sector": "Robotics & Drones",
+        "icon": "💳",
+        "prompt": "Design next-gen machines—robots or UAVs—that enhance safety, speed, and efficiency across industries and public services.",
+        "challenges": ["Financial inclusion", "Risk assessment", "Data privacy", "Usability and accessibility"],
+        "skills": ["Embedded Systems", "Drone Programming", "AI & Computer Vision", "Sensor Integration"]
+      },
+      {
+        "sector": "IoT & Hardware",
+        "icon": "🌾",
+        "prompt": "Create innovative IoT systems that sense, collect, and act—powering smarter homes, cities, industries, and environments.",
+        "challenges": ["Data Reliability", "Network stabiility", "Scalability Issues"],
+        "skills": ["AI/ML", "Mobile Development", "Hardware Integation", "IOT Protocols"]
+      },
+      {
+        "sector": "Smart Automation & Vehicles",
+        "icon": "🌍",
+        "prompt": "Build intelligent vehicle systems that enhance safety, automation, navigation, and real-time decision-making on the road.",
+        "challenges": ["Route optimization", "Real ti safety", "Senor accuracy"],
+        "skills": ["Automotive Electronics", "AI & ML", "EV Fundamentals", "Embedded Systems"]
+      },
+      {
+        "sector": "Blockchain & Cybersecurity",
+        "icon": "🚗",
+        "prompt": "Create solutions that strengthen digital security, prevent threats, and leverage blockchain for trust, privacy, and integrity",
+        "challenges": ["Data Integrity", "Privacy Protection"],
+        "skills": ["Algorithms", "Smart Contract Development", "Blockchain Architecture"]
+      },
+      {
+        "sector": "Education for All",
+        "icon": "🚗",
+        "prompt": "Create solutions that strengthen educational outreach for those who are deprived of quality education. The solutions must focus on accessibility, affordability, and inclusivity",
+        "challenges": ["Data Integrity", "Privacy Protection"],
+        "skills": ["LMS", "Smart Learning solutions", "Mobile apps Development"]
+      },
+      {
+        "sector": "AI and Machine Learning",
+        "icon": "🚗",
+        "prompt": "Build intelligent systems that learn from data to solve real-world problems through prediction, automation, and decision-making",
+        "challenges": ["Computational Limits", "Privacy Protection", "Deployment Complexity"],
+        "skills": ["Machine Learning", "Python Development", "Math & Statistics"]
+      },
+      {
+        "sector": "Unchartered Territories",
+        "icon": "🚗",
+        "prompt": "Design and develop solutions in any field, giving you complete freedom to experiment, innovate, and showcase your best ideas.",
+        "challenges": ["Design thinking", "Vast skies to think", "Implementation Challenges"],
+        "skills": ["Algorithms", "Open to design", "Hardware Integration", "Creative Thinking"]
+      }
+    ]
+  },
+
+  "media": {
+    "title": "RealSkill Hackathon Gallery",
+    "description": "Experience the energy and excitement from our previous RealSkill Hackathon. Watch highlights and browse through memorable moments.",
+    "featuredVideo": {
+      "title": "RealSkill Hackathon Grand Finale",
+      "description": "Watch the amazing projects and celebrations from our previous edition.",
+      "youtubeId": "M7lc1UVf-VE"
+    },
+    "galleryImages": [
+      "/images/1.jpg",
+      "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=400&q=80",
+      "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=400&q=80"
+    ],
+    "additionalVideos": [
+      { "title": "Participant Interviews", "id": "dQw4w9WgXcQ" },
+      { "title": "Mentor Sessions", "id": "dQw4w9WgXcQ" },
+      { "title": "Project Demos", "id": "dQw4w9WgXcQ" }
+    ]
+  },
+
+  "faqs": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Who can participate?",
+        "answer": "Any developer, student, or tech enthusiast can participate. Both individuals and teams are welcome."
+      },
+      {
+        "question": "Do I need to pay to register?",
+        "answer": "No, registration is completely free for all participants."
+      },
+      {
+        "question": "What are the team size requirements?",
+        "answer": "You can participate individually or in teams of up to 4 members."
+      },
+      {
+        "question": "What technology stack should I use?",
+        "answer": "You're free to use any technology stack you're comfortable with. The focus is on building functional solutions."
+      },
+      {
+        "question": "How are projects judged?",
+        "answer": "Projects are evaluated based on innovation, technical complexity, usability, and real-world impact by a panel of industry experts."
+      },
+      {
+        "question": "Can I use existing code?",
+        "answer": "You must build new code during the hackathon, but you can use open-source libraries and frameworks."
+      }
+    ]
+  },
+
+  "register": {
+    "title": "Ready to Build Something Amazing?",
+    "tagline": "🎉 Limited Seats Available",
+    "description": "Join India's most practical hackathon. Transform your ideas into reality, learn from experts, and launch your career to new heights.",
+    "features": [
+      { "text": "No payment required", "color": "green" },
+      { "text": "Complete registration in the popup form", "color": "blue" },
+      { "text": "Get instant confirmation", "color": "purple" }
+    ]
+  },
+
+  "formOptions": {
+    "techStackOptions": [
+      "React", "Node.js", "Python", "JavaScript", "TypeScript", "Java",
+      "Spring Boot", "Vue.js", "Angular", "Express.js", "Django", "Flask",
+      "MongoDB", "PostgreSQL", "MySQL", "Firebase", "AWS", "Azure",
+      "Docker", "Kubernetes", "React Native", "Flutter", "Swift", "Kotlin"
+    ],
+    "skillOptions": [
+      "Frontend Development", "Backend Development", "Full Stack Development",
+      "Mobile Development", "UI/UX Design", "DevOps", "Cloud Computing",
+      "Machine Learning", "Data Science", "AI/ML", "Blockchain", "IoT",
+      "Cybersecurity", "Product Management", "Project Management", "QA Testing"
+    ],
+    "volunteerRoles": [
+      "Event Coordination",
+      "Technical Mentor",
+      "Judge",
+      "Workshop Facilitator",
+      "Participant Support",
+      "Social Media & Marketing",
+      "Logistics & Operations",
+      "Content Creation"
+    ],
+    "availabilityOptions": [
+      "Pre-event Planning",
+      "During Hackathon (Full-time)",
+      "During Hackathon (Part-time)",
+      "Post-event Support",
+      "Weekends Only",
+      "Flexible Schedule"
+    ],
+    "partnershipTypes": [
+      "Financial Sponsorship",
+      "In-Kind Sponsorship",
+      "Mentorship Program",
+      "Workshop Hosting",
+      "Recruitment Partnership",
+      "Technology Partnership",
+      "Community Partnership",
+      "Media Partnership"
+    ],
+    "organizationTypes": [
+      "Technology Company",
+      "Startup",
+      "Enterprise Corporation",
+      "Educational Institution",
+      "Non-Profit Organization",
+      "Government Agency",
+      "VC/Investment Firm",
+      "Media Company",
+      "Other"
+    ]
+  }
+}
